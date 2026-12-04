@@ -71,6 +71,21 @@ val controller = tag.newInReadController {
     it.contentOverride = AdPlayerContentOverride.DirectUrl(
         urls = listOf("https://my-cdn.com/video.mp4"),
     )
+
+    // Pre-loader that is shown before the ad is loaded
+    // * available since 4.8.0
+    it.preLoader = AdPlayerPreLoader.Drawable(R.drawable.player_preloader)
+    
+    // Disables caching in the WebView, this ensures fresh scripts will be loaded each time
+    // * available since 4.9.1
+    it.disableWebViewCaching = true
+
+    // Additional macros that will be passed to the player.
+    // * available since 4.10.0
+    it.macros = mapOf(
+        "AV_APPNAME" to "My Awesome Application",
+        "AV_APPSTOREURL" to "https://play.google.com/store/apps/details?id=com.awesome.app",
+    )
 }
 ```
 
