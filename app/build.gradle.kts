@@ -43,7 +43,7 @@ kotlin {
 
 dependencies {
     //noinspection UseTomlInstead
-    implementation("com.adservrs:ad-player-lite:4.10.1")
+    implementation("com.adservrs:ad-player-lite:4.11.0")
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
